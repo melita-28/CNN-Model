@@ -1,6 +1,7 @@
 # Pattern Recognition for Financial Time Series Forecasting
 
 **Name:** Melita Mariam Mathew
+
 **Registration Number:** TCR24CS046
 
 This repository contains the completion of the "Pattern Recognition for Financial Time Series Forecasting" assignment. It implements a complete end-to-end pipeline that transforms raw multivariate financial time series data into short-time spectrograms, which are then used to train a PyTorch Convolutional Neural Network (CNN) to predict future price direction.
